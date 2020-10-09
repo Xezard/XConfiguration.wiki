@@ -11,7 +11,7 @@ First include jitpack repository:
     <id>jitpack.io</id>
     <url>https://jitpack.io</url>
   </repository>
-And then add XConfiguration library to the dependency:
+And then add XConfiguration to the dependency:
 - Gradle: 
   ```
   dependencies {
