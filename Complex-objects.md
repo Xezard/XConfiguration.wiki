@@ -1,5 +1,5 @@
 To serialize complex objects, such objects must implement the 'ru.xezard.configurations.bukkit.serialization.ConfigurationSerializable' interface.
-You can also specify the annotation "@SerializableAs("ClassName")" to change the key to your object in the configuration from the full name along with the package to the annotation value.
+You can also specify the annotation "ru.xezard.configurations.bukkit.serialization.SerializableAs("ClassName")" to change the key to your object in the configuration from the full name along with the package to the annotation value.
 
 Without '@SerializableAs' annotation:
 ```yaml
