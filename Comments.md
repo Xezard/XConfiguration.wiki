@@ -5,9 +5,9 @@ You can specify comments for your fields in the configuration:
 public class MessagesConfiguration
 extends Configuration
 {
-    public MessagesConfiguration(Plugin plugin)
+    public MessagesConfiguration(Folder folder)
     {
-    	super(plugin, "messages.yml");
+    	super(folder.getAbsolutePath() + File.separator + "messages.yml");
     }
 	
     @ConfigurationField("Hello-world.With-comment-above")
