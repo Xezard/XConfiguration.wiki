@@ -41,7 +41,7 @@ extends JavaPlugin
         (
                 TemplateConfiguration.class,
                 this.getDataFolder() + File.separator + "test", // We indicate the path and name of the folder in which our files are located
-                true // if true - ConfigurationLoader will load all files from all folders in this directory.
+                true // if true - ConfigurationLoader will load all files from all folders in specified "test" directory.
         );
 
         templateExampleConfigurations.forEach((template) -> this.exampleObjects.add(template.getObject()));
