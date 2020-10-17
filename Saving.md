@@ -1,4 +1,4 @@
-To save the changed values to the yml configuration, just change the value in the configuration class and call configuration.save();
+In general, to save some value to the yml configuration, you just need to change the value of a field in the configuration class and call configuration.save() method.
 
 Examples:
 ```java
