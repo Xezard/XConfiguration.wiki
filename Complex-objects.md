@@ -59,7 +59,7 @@ extends Configuration
 
 Don't forget to register your class in the ru.xezard.configurations.bukkit.serialization.ConfigurationSerialization class:
 ```java
-public class RulesPunishmentsPlugin
+public class YourPlugin
 extends JavaPlugin
 {
     static
