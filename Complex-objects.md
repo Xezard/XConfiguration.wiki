@@ -56,3 +56,15 @@ extends Configuration
     public POJO pojo = new POJO("pojo", 1);
 }
 ```
+
+Don't forget to register your class in the ConfigurationSerialization class:
+```java
+public class RulesPunishmentsPlugin
+extends JavaPlugin
+{
+    static
+    {
+        ConfigurationSerialization.registerClass(POJO.class);
+    }
+}
+```
